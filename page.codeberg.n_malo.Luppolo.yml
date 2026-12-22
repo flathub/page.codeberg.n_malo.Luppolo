@@ -30,7 +30,7 @@ modules:
     sources:
       - type: git 
         url: https://codeberg.org/n-malo/luppolo.git
-        tag: "v0.3.1"
-        commit: "f1385b8359e04c2ebd4f2ca32729b39270e3b079"
+        tag: "v0.3.2"
+        commit: "1f6b2ab14f6ee7eeda8ab0c8305d285c2f7eb166"
       - cargo-sources.json
 
